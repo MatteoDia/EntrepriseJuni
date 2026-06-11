@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl" xmlns:th="http://www.thymeleaf.org" th:fragment="layout (pageTitle, content)">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title th:text="${pageTitle} + ' | Solidariteit Anderlecht'">Solidariteit Anderlecht</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf8',
+                            100: '#ccfbf0',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            800: '#115e59',
+                            900: '#134e4a'
+                        },
+                        accent: {
+                            400: '#fbbf24',
+                            500: '#f59e0b'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-800 font-sans">
+<header class="bg-brand-800 text-white shadow-lg">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+            <a th:href="@{/}" class="text-xl font-bold tracking-tight hover:text-accent-400 transition-colors">
+                Solidariteit Anderlecht
+            </a>
+            <div class="flex items-center gap-6 text-sm font-medium">
+                <a th:href="@{/new}" class="hover:text-accent-400 transition-colors">New</a>
+                <a th:href="@{/about}" class="hover:text-accent-400 transition-colors">About</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="flex-grow" th:replace="${content}">
+    Content
+</main>
+
+<footer class="bg-brand-900 text-brand-100 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm">
+        <p>&copy; 2026 Solidariteit Anderlecht. Alle rechten voorbehouden.</p>
+        <a th:href="@{/contact}" class="hover:text-white transition-colors underline underline-offset-4">Contact</a>
+    </div>
+</footer>
+</body>
+</html>

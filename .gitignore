@@ -1,0 +1,27 @@
+target/
+
+# IntelliJ (lokaal gegenereerd)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / VS Code
+.project
+.classpath
+.settings/
+.vscode/
+
+# Logs and binaries
+*.log
+*.class
+*.war
+*.ear
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+application-local.properties

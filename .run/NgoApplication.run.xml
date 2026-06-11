@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="NgoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="enterprise-apps-matteo-diaz-niembro" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="be.ehb.ngo.NgoApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
